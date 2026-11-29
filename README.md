@@ -20,6 +20,7 @@ We learn what stays fixed in a sequence from a single element, then model what c
 
 ## Selected projects
 
-- **Camera Connect Four** reads a physical board with OpenCV, tracks each turn and calls out the computer’s next move. [See the board and detection pipeline](https://github.com/Gal-Fadlon/camera-connect-four#readme)
 - **Open-set recognition** learns an embedding for handwritten digits and tests when a classifier should reject an unfamiliar image. [Explore the experiments](https://github.com/Gal-Fadlon/Open-Set-Recognition-With-Contrastive-Learning#readme)
+- **OCR in the Cloud** distributes image URLs across Amazon EC2 workers and returns an HTML report pairing each image with its extracted text. [Explore the OCR pipeline](https://github.com/Gal-Fadlon/OCR-in-the-cloud#readme)
+- **Camera Connect Four** reads a physical board with OpenCV, tracks each turn and calls out the computer’s next move. [See the board and detection pipeline](https://github.com/Gal-Fadlon/camera-connect-four#readme)
 - **Trigram prediction with Hadoop** turns 218 GB of Google Books counts into ranked next-word candidates through four MapReduce jobs. [Follow a phrase through the pipeline](https://github.com/Gal-Fadlon/hadoop-trigram-prediction#readme)
