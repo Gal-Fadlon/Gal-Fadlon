@@ -5,7 +5,7 @@ I study how to generate time series when observations are sparse or missing. Wit
 ## Selected publications
 
 **Closing the Loop · PSLR** &nbsp; · &nbsp; *NeurIPS 2026*  
-Can a generator help fill in the data it learns from? We alternate between sampling plausible completions and updating the generator. Idan Arbiv and I contributed equally. [Project page](https://imageni2r.vercel.app/closing-the-loop)
+Can a generator help fill in the data it learns from? We alternate between sampling plausible completions and updating the generator. Idan Arbiv and I contributed equally. [Paper (PDF)](https://arxiv.org/pdf/2611.14659v1) · [Code (private)](https://github.com/azencot-group/PSLR) · [Project page](https://imageni2r.vercel.app/closing-the-loop)
 
 **ImagenI2R** &nbsp; · &nbsp; *NeurIPS 2025*  
 We use a transformer to complete an irregular series, then train an image diffusion model with a mask that distinguishes observed values from estimates. Idan Arbiv and I contributed equally. [Paper](https://arxiv.org/abs/2510.06699) · [Code](https://github.com/azencot-group/ImagenI2R)
