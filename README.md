@@ -2,7 +2,7 @@
 
 ## As Seen In
 
-<a href="https://neurips.cc/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/neurips-with-divider.svg?v=original-rule 1.6x"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/neurips-with-divider.svg?v=original-rule" alt="NeurIPS"></picture></a><a href="https://icml.cc/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/icml.svg?v=original-rule 1.6x"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/icml.svg?v=original-rule" alt="ICML"></picture></a>
+<a href="https://neurips.cc/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/ecd01dad18b147e239c9511c5690b4af2eb7fa0e/assets/neurips-with-divider.svg 1.6x"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/ecd01dad18b147e239c9511c5690b4af2eb7fa0e/assets/neurips-with-divider.svg" alt="NeurIPS"></picture></a><a href="https://icml.cc/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/ecd01dad18b147e239c9511c5690b4af2eb7fa0e/assets/icml.svg 1.6x"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/ecd01dad18b147e239c9511c5690b4af2eb7fa0e/assets/icml.svg" alt="ICML"></picture></a>
 
 ## Selected publications
 
