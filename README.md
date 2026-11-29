@@ -1,7 +1,5 @@
 ![Applied AI Researcher — Generative Models & Agentic Frameworks](https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/research-banner.svg)
 
-I study how to generate time series when observations are sparse or missing. With the Sequential Learning Group, I work on diffusion models that turn sequences into images and learn from the measurements we actually have.
-
 ## Selected publications
 
 **Closing the Loop · PSLR** &nbsp; · &nbsp; *NeurIPS 2026*  
