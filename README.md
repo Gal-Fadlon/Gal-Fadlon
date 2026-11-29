@@ -1,5 +1,9 @@
 ![Applied AI Researcher — Generative Models & Agentic Frameworks](https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/research-banner.svg)
 
+## As Seen In
+
+![NeurIPS and ICML](https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/conference-logos.svg)
+
 ## Selected publications
 
 **Closing the Loop · PSLR** &nbsp; · &nbsp; *NeurIPS 2026*  
