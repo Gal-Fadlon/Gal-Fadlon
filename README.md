@@ -6,6 +6,8 @@
 
 ## Selected publications
 
+[View my Google Scholar profile](https://scholar.google.com/citations?user=ndAi30kAAAAJ&hl=en)
+
 **Closing the Loop · PSLR** &nbsp; · &nbsp; *NeurIPS 2026*  
 Can a generator help fill in the data it learns from? We alternate between sampling plausible completions and updating the generator. Idan Arbiv and I contributed equally. [Paper (PDF)](https://arxiv.org/pdf/2611.14659v1) · [Code](https://github.com/azencot-group/PSLR) · [Project page](https://imageni2r.vercel.app/closing-the-loop)
 
