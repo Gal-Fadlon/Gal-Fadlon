@@ -2,7 +2,7 @@
 
 ## As Seen In
 
-![NeurIPS and ICML](https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/conference-logos.svg)
+<a href="https://neurips.cc/"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/neurips.svg" alt="NeurIPS" width="204"></a> <a href="https://icml.cc/"><img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/icml.svg" alt="ICML" width="204"></a>
 
 ## Selected publications
 
