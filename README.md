@@ -6,7 +6,7 @@
 Can a generator help fill in the data it learns from? We alternate between sampling plausible completions and updating the generator. Idan Arbiv and I contributed equally. [Paper (PDF)](https://arxiv.org/pdf/2611.14659v1) · [Code](https://github.com/azencot-group/PSLR) · [Project page](https://imageni2r.vercel.app/closing-the-loop)
 
 **ImagenI2R** &nbsp; · &nbsp; *NeurIPS 2025*  
-We use a transformer to complete an irregular series, then train an image diffusion model with a mask that distinguishes observed values from estimates. Idan Arbiv and I contributed equally. [Paper](https://arxiv.org/abs/2510.06699) · [Code](https://github.com/azencot-group/ImagenI2R)
+We use a transformer to complete an irregular series, then train an image diffusion model with a mask that distinguishes observed values from estimates. Idan Arbiv and I contributed equally. [Paper](https://arxiv.org/abs/2510.06699) · [Code](https://github.com/azencot-group/ImagenI2R) · [Project page](https://imageni2r.vercel.app/imageni2r)
 
 **ImagenTime** &nbsp; · &nbsp; *NeurIPS 2024*  
 We map time series into images with invertible transforms. A diffusion model learns in image space, and the inverse transform converts its samples back into short or long sequences. [Paper](https://arxiv.org/abs/2410.19538) · [Code](https://github.com/azencot-group/ImagenTime)
