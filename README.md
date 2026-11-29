@@ -18,7 +18,7 @@ We use a transformer to complete an irregular series, then train an image diffus
 We map time series into images with invertible transforms. A diffusion model learns in image space, and the inverse transform converts its samples back into short or long sequences. [Paper](https://arxiv.org/abs/2410.19538) · [Code](https://github.com/azencot-group/ImagenTime)
 
 **DBSE** &nbsp; · &nbsp; *ICML 2024*  
-We learn what stays fixed in a sequence from a single element, then model what changes across the remaining steps. [Paper](https://proceedings.mlr.press/v235/berman24a.html) · [Code](https://github.com/azencot-group/DBSE)
+We learn what stays fixed in a sequence from a single element, then model what changes across the remaining steps. [Paper](https://arxiv.org/abs/2406.18131) · [Code](https://github.com/azencot-group/DBSE)
 
 ## Selected projects
 
