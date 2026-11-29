@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/profile-compact.jpg">
-  <img src="https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/profile.jpg" alt="Gal Fadlon — machine learning research in time series and generative modeling" width="100%">
-</picture>
+![Applied AI Researcher — Generative Models & Agentic Frameworks](https://raw.githubusercontent.com/Gal-Fadlon/Gal-Fadlon/main/assets/research-banner.svg)
 
 I study how to generate time series when observations are sparse or missing. With the Sequential Learning Group, I work on diffusion models that turn sequences into images and learn from the measurements we actually have.
 
